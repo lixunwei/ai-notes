@@ -1,0 +1,7 @@
+interface:
+  display_name: "笔记整理归档"
+  short_description: "归类重命名并规范化个人中文技术笔记"
+  default_prompt: "Use $organize-notes to classify and normalize my Chinese technical notes."
+
+policy:
+  allow_implicit_invocation: true

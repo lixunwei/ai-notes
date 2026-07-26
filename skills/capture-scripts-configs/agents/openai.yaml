@@ -1,0 +1,7 @@
+interface:
+  display_name: "脚本配置沉淀"
+  short_description: "把常用脚本命令和配置沉淀为中文笔记"
+  default_prompt: "Use $capture-scripts-configs to turn scripts, commands, or config snippets into reusable Chinese notes."
+
+policy:
+  allow_implicit_invocation: true
